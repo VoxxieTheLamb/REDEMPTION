@@ -8,7 +8,7 @@
   top: 0;
   z-index: 1000;
   border-radius: 100px;
-  border: 2px white dashed;
+  border: 2px #aaaaaa dashed;
 }
 
 .logo {
