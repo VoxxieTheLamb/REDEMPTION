@@ -1,5 +1,5 @@
 :root {
-  --theme-color: #000000;
+    --theme-color: #000000;
 }
 
 * {
@@ -9,7 +9,8 @@
 }
 
 body {
-     background: var(--theme-color)
+    background: var(--theme-color);
+    overflow-x: hidden;
 }
 
 button {
@@ -91,4 +92,8 @@ button:focus-visible {
     left: -2px;
     text-shadow: 2px 0 #fc00ff;
     animation: glitch-slice-2 0.5s infinite linear alternate-reverse;
+}
+
+.specialBtn:hover {
+    background-color: #bb1111 !important;
 }

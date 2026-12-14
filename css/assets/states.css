@@ -5,11 +5,22 @@
     justify-content: center;
     background-color: #001359;
     width: fit-content;
-    border-radius: 100%;
-    border: 3px gray dashed
+    border-radius: 20%;
+    border: 3px gray dashed;
+
+}
+
+.state img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
 }
 
 .stateCenter {
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
 }
