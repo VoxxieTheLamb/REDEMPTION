@@ -1,0 +1,16 @@
+#glitch-overlay {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0;
+}
+
+#glitch-overlay.active {
+    opacity: 1;
+    animation: screen-glitch 0.45s steps(2, end) forwards;
+}
+
+body.shake {
+    animation: body-shake 0.35s linear;
+}

@@ -1,0 +1,15 @@
+.state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #001359;
+    width: fit-content;
+    border-radius: 100%;
+    border: 3px gray dashed
+}
+
+.stateCenter {
+    display: flex;
+    justify-content: center;
+}
