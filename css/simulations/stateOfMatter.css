@@ -1,0 +1,49 @@
+.align {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+canvas {
+    border: 2px white dashed;
+}
+#statesCanvas {
+    width: 60vw;
+    height: 70vh;
+}
+#mapCanvas {
+    width: 30vw;
+    height: 40vh;
+}
+.sim {
+    display: flex;
+    align-items: center;
+}
+.center {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.Thermal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--thermal-color);
+    border-radius: 100px;
+    border: 2px white dashed;
+    width: 350px;
+    height: 150px;
+}
+.Pressure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--thermal-color);
+    border-radius: 100px;
+    border: 2px white dashed;
+    width: 350px;
+    height: 150px;
+}
+input[type='range'] {
+    width: 300px;
+}

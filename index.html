@@ -4,12 +4,7 @@
     <title> The Basis of Life</title>
     <link rel="icon" type="image/x-icon" href="assets/icons/water.ico">
     <link rel="stylesheet" href="css/import.css">
-    <script src="js/lowdetail.js" defer></script>
-    <script src="js/button.js" defer></script>
-    <script src="js/scroll.js" defer></script>
-    <script src="js/stars.js" defer></script>
-    <script src="js/slide.js" defer></script>
-    <script src="js/swap.js" defer></script>
+    <script src="js/import.js"></script>
 
 </head>
 <body>
@@ -38,6 +33,7 @@
         <button class="specialBtn" id="old"> Transfer to Old Version</button>
     </header>
     <hr>
+
     <main>
         <section class="answers">
             <div id="spAnswer">
@@ -63,7 +59,29 @@
                 </div>
                 <div class="state scroll-item">
                     <h2> Gas</h2>
-                    <img src="assets/images/Air.png">
+                    <img src="assets/images/Air.png" id="spClick">
+                </div>
+                <div class="state scroll-item" id="hidden">
+                    <h2 id="plasma"> Plasma</h2>
+                    <img src="assets/images/plasma.png">
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section class="simulation">
+            <div class="sim center" id="SoMSim">
+                <canvas id="statesCanvas"></canvas>
+                <div class="align">
+                    <div class="Thermal">
+                        <h2>Thermal Energy</h2>
+                        <input type="range" min="0" max="1000" step="1" id="heatSlider">
+                        <h2> Currently: <span id="Thermal"> 0K</span></h2>
+                    </div>
+                    <div class="Pressure">
+                        <h2>Pressure</h2>
+                        <input type="range">
+                    </div>
+                    <canvas id="mapCanvas"></canvas>
                 </div>
             </div>
         </section>
